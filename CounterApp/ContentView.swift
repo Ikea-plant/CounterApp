@@ -11,6 +11,7 @@ struct ContentView: View {
     @State private var count = 0
     
     var body: some View {
+        Text("This is your button. Use it wisely.")
         VStack(spacing: 20) {
             Text("Count: \(count)")
                 .font(.largeTitle)
@@ -20,13 +21,6 @@ struct ContentView: View {
                 count += 1
             }
             .buttonStyle(.borderedProminent)
-            Text("Hello, world!")
-                .padding()
-                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8.0))
-            Text("The time is now.")
-                .padding()
-                .background(Color.teal, in: RoundedRectangle(cornerRadius: 8.0))
-            
         }
         .padding()
     }
