@@ -20,10 +20,13 @@ struct ContentView: View {
                 count += 1
             }
             .buttonStyle(.borderedProminent)
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
             Text("Hello, world!")
+                .padding()
+                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8.0))
+            Text("The time is now.")
+                .padding()
+                .background(Color.teal, in: RoundedRectangle(cornerRadius: 8.0))
+            
         }
         .padding()
     }
